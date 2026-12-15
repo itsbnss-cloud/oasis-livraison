@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oasis — Visuels mis à jour (15/12)</title><meta name="robots" content="noindex">
+<link rel="icon" href="logo.svg">
+<style>
+:root{--o1:#ff7a1a;--o2:#e8452c;--ink:#1d1410;--mut:#7a6a60;--bg:#fff8f1;--card:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(135deg,#ffb347,var(--o1) 45%,var(--o2));color:#fff;padding:36px 20px 70px;text-align:center}
+header img{width:130px;height:auto;filter:drop-shadow(0 6px 14px rgba(0,0,0,.25))}
+h1{margin:14px 0 6px;font-size:clamp(22px,4vw,34px);letter-spacing:-.02em}
+header p{margin:0;opacity:.92}
+main{max-width:1150px;margin:-44px auto 60px;padding:0 16px}
+section{background:var(--card);border-radius:22px;box-shadow:0 10px 30px rgba(120,50,10,.10);padding:22px;margin-bottom:26px}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:18px}
+h2{margin:0;font-size:22px}.sub{color:var(--mut);font-size:14px;margin-top:4px}
+.btn{appearance:none;border:0;border-radius:999px;padding:13px 22px;font-weight:700;font-size:15px;cursor:pointer;color:#fff;background:linear-gradient(135deg,var(--o1),var(--o2));box-shadow:0 6px 16px rgba(232,69,44,.3);text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+.btn:disabled{opacity:.6;cursor:wait}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.card{border:1px solid #f1e3d6;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.pic{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;background:#f3efe9}
+.pic.chk{background:conic-gradient(#eee 25%,#fafafa 0 50%,#eee 0 75%,#fafafa 0) 0 0/20px 20px}
+.uber .pic{aspect-ratio:5/4}
+.pic img{width:100%;height:100%;object-fit:contain}
+.meta{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.name{font-weight:650;font-size:14px;line-height:1.25}
+.where{font-size:12px;color:var(--mut)}
+.row{display:flex;align-items:center;justify-content:space-between;margin-top:auto;gap:8px}
+.tag{font-size:11px;font-weight:700;padding:3px 8px;border-radius:999px;background:#fff0e4;color:#c4501d}
+.tag.new{background:#e5f7ea;color:#1c7c3a}
+.dl{font-size:13px;font-weight:700;color:var(--o2);text-decoration:none}
+footer{text-align:center;color:var(--mut);font-size:13px;padding-bottom:30px}
+.bar{height:4px;background:#f6e6d8;border-radius:4px;overflow:hidden;margin-top:8px;display:none}.bar i{display:block;height:100%;width:0;background:var(--o2);transition:width .2s}
+</style></head><body>
+<header><img src="logo.svg" alt="Oasis"><h1>Visuels mis à jour</h1><p>Livraison du 15 décembre 2026 · Borne et Uber Eats</p></header>
+<main id="m"></main>
+<footer>Jeune Designer</footer>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+const D={"borne": [{"name": "Tenders par 2.png", "path": "Produits/07 - Tex Mex/Tenders par 2.png", "file": "files/borne/tenders-par-2.png", "thumb": "thumbs/borne/tenders-par-2.webp", "size": 667200, "new": true}, {"name": "Avalanche Chicken.png", "path": "Produits/01 - Signature/Avalanche Chicken.png", "file": "files/borne/avalanche-chicken.png", "thumb": "thumbs/borne/avalanche-chicken.webp", "size": 722728, "new": true}, {"name": "Menu — Avalanche Chicken.png", "path": "Produits/01 - Signature/Menu — Avalanche Chicken.png", "file": "files/borne/menu-avalanche-chicken.png", "thumb": "thumbs/borne/menu-avalanche-chicken.webp", "size": 738235, "new": true}, {"name": "Waffle cheddar tenders.png", "path": "Produits/07 - Tex Mex/Waffle cheddar tenders.png", "file": "files/borne/waffle-cheddar-tenders.png", "thumb": "thumbs/borne/waffle-cheddar-tenders.webp", "size": 631812, "new": false}, {"name": "Waffle cheddar BBQ effiloché.png", "path": "Produits/07 - Tex Mex/Waffle cheddar BBQ effiloché.png", "file": "files/borne/waffle-cheddar-bbq-effiloche.png", "thumb": "thumbs/borne/waffle-cheddar-bbq-effiloche.webp", "size": 613119, "new": false}, {"name": "Waffle cheddar bacon de bœuf.png", "path": "Produits/07 - Tex Mex/Waffle cheddar bacon de bœuf.png", "file": "files/borne/waffle-cheddar-bacon-de-buf.png", "thumb": "thumbs/borne/waffle-cheddar-bacon-de-buf.webp", "size": 597951, "new": false}, {"name": "Waffle cheddar jalapeño.png", "path": "Produits/07 - Tex Mex/Waffle cheddar jalapeño.png", "file": "files/borne/waffle-cheddar-jalapeno.png", "thumb": "thumbs/borne/waffle-cheddar-jalapeno.webp", "size": 618785, "new": false}, {"name": "10 - Menu Étudiant.png", "path": "Catégories/10 - Menu Étudiant.png", "file": "files/borne/10-menu-etudiant.png", "thumb": "thumbs/borne/10-menu-etudiant.webp", "size": 867971, "new": true}, {"name": "05 - Box.png", "path": "Catégories/05 - Box.png", "file": "files/borne/05-box.png", "thumb": "thumbs/borne/05-box.webp", "size": 945714, "new": false}, {"name": "07 - Tex Mex.png", "path": "Catégories/07 - Tex Mex.png", "file": "files/borne/07-tex-mex.png", "thumb": "thumbs/borne/07-tex-mex.webp", "size": 908252, "new": false}, {"name": "08 - Desserts.png", "path": "Catégories/08 - Desserts.png", "file": "files/borne/08-desserts.png", "thumb": "thumbs/borne/08-desserts.webp", "size": 947134, "new": false}, {"name": "09 - Boissons.png", "path": "Catégories/09 - Boissons.png", "file": "files/borne/09-boissons.png", "thumb": "thumbs/borne/09-boissons.webp", "size": 686279, "new": false}], "uber": [{"name": "Couverture Uber.jpg", "path": "00 - Couverture/Couverture Uber.jpg", "file": "files/uber/couverture-uber.jpg", "thumb": "thumbs/uber/couverture-uber.webp", "size": 1019316, "new": true}, {"name": "Tenders par 2.jpg", "path": "03 - Frites & Tenders/Tenders par 2.jpg", "file": "files/uber/tenders-par-2.jpg", "thumb": "thumbs/uber/tenders-par-2.webp", "size": 799453, "new": true}, {"name": "Avalanche Chicken.jpg", "path": "01 - Burgers/Avalanche Chicken.jpg", "file": "files/uber/avalanche-chicken.jpg", "thumb": "thumbs/uber/avalanche-chicken.webp", "size": 721536, "new": true}, {"name": "Menu — Avalanche Chicken.jpg", "path": "10 - Menus burgers (waffle + boisson)/Menu — Avalanche Chicken.jpg", "file": "files/uber/menu-avalanche-chicken.jpg", "thumb": "thumbs/uber/menu-avalanche-chicken.webp", "size": 1238788, "new": true}, {"name": "Menu — Avalanche Beef.jpg", "path": "10 - Menus burgers (waffle + boisson)/Menu — Avalanche Beef.jpg", "file": "files/uber/menu-avalanche-beef.jpg", "thumb": "thumbs/uber/menu-avalanche-beef.webp", "size": 1096492, "new": false}, {"name": "Menu — Long Bacon.jpg", "path": "10 - Menus burgers (waffle + boisson)/Menu — Long Bacon.jpg", "file": "files/uber/menu-long-bacon.jpg", "thumb": "thumbs/uber/menu-long-bacon.webp", "size": 1146058, "new": false}, {"name": "Menu — Long Chicken.jpg", "path": "10 - Menus burgers (waffle + boisson)/Menu — Long Chicken.jpg", "file": "files/uber/menu-long-chicken.jpg", "thumb": "thumbs/uber/menu-long-chicken.webp", "size": 1116134, "new": false}, {"name": "Menu — Burger double cheese salade.jpg", "path": "10 - Menus burgers (waffle + boisson)/Menu — Burger double cheese salade.jpg", "file": "files/uber/menu-burger-double-cheese-salade.jpg", "thumb": "thumbs/uber/menu-burger-double-cheese-salade.webp", "size": 1106068, "new": false}, {"name": "Oasis Tropical.jpg", "path": "09 - Boissons/Oasis Tropical.jpg", "file": "files/uber/oasis-tropical.jpg", "thumb": "thumbs/uber/oasis-tropical.webp", "size": 871918, "new": false}, {"name": "7UP.jpg", "path": "09 - Boissons/7UP.jpg", "file": "files/uber/7up.jpg", "thumb": "thumbs/uber/7up.webp", "size": 844367, "new": false}, {"name": "7UP Cherry.jpg", "path": "09 - Boissons/7UP Cherry.jpg", "file": "files/uber/7up-cherry.jpg", "thumb": "thumbs/uber/7up-cherry.webp", "size": 851987, "new": false}, {"name": "Cristaline Citronnade.jpg", "path": "09 - Boissons/Cristaline Citronnade.jpg", "file": "files/uber/cristaline-citronnade.jpg", "thumb": "thumbs/uber/cristaline-citronnade.webp", "size": 875964, "new": false}, {"name": "19. Chicken Pop cheddar bacon.jpg", "path": "02 - Wraps & Chicken Pop/19. Chicken Pop cheddar bacon.jpg", "file": "files/uber/19.-chicken-pop-cheddar-bacon.jpg", "thumb": "thumbs/uber/19.-chicken-pop-cheddar-bacon.webp", "size": 653485, "new": false}]};
+const S={borne:{t:"Borne",s:"PNG 1024×1024 fond transparent — remplacez les fichiers dans les mêmes dossiers de la borne.",z:"Oasis Borne - mise à jour 15-12.zip",dir:"Borne - mise à jour 15-12"},
+uber:{t:"Uber Eats",s:"JPG 1440×1152 — à mettre en ligne sur la fiche Uber Eats (la couverture va en photo de couverture).",z:"Oasis Uber Eats - mise à jour 15-12.zip",dir:"Uber Eats - mise à jour 15-12"}};
+const m=document.getElementById('m');const ko=n=>(n/1024/1024).toFixed(1).replace('.',',')+' Mo';
+for(const k of ['borne','uber']){const it=D[k];const tot=it.reduce((a,b)=>a+b.size,0);
+ const sec=document.createElement('section');sec.className=k;
+ sec.innerHTML=`<div class="top"><div><h2>${S[k].t} · ${it.length} fichiers</h2><div class="sub">${S[k].s}</div></div><div><button class="btn" data-k="${k}">⬇ Tout télécharger (${ko(tot)})</button><div class="bar"><i></i></div></div></div><div class="grid"></div>`;
+ const g=sec.querySelector('.grid');
+ for(const f of it){const where=f.path.includes('/')?f.path.slice(0,f.path.lastIndexOf('/')):'';
+  const c=document.createElement('div');c.className='card';
+  c.innerHTML=`<div class="pic ${k==='borne'?'chk':''}"><img loading="lazy" src="${f.thumb}" alt=""></div><div class="meta"><div class="name">${f.name.replace(/\.(png|jpg)$/,'')}</div><div class="where">📁 ${where}</div><div class="row"><span class="tag ${f.new?'new':''}">${f.new?'Nouveau':'Modifié'}</span><a class="dl" href="${f.file}" download="${f.name}">Télécharger</a></div></div>`;
+  g.appendChild(c);}
+ m.appendChild(sec);}
+document.querySelectorAll('.btn[data-k]').forEach(b=>b.onclick=async()=>{const k=b.dataset.k;const it=D[k];const bar=b.nextElementSibling,i=bar.firstChild;
+ b.disabled=true;bar.style.display='block';const lab=b.textContent;
+ try{const z=new JSZip();let n=0;for(const f of it){b.textContent=`Préparation ${++n}/${it.length}…`;const r=await fetch(f.file);if(!r.ok)throw 0;z.file(S[k].dir+'/'+f.path,await r.blob());i.style.width=(n/it.length*100)+'%';}
+  const blob=await z.generateAsync({type:'blob',compression:'STORE'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=S[k].z;a.click();b.textContent='✓ Téléchargé';}
+ catch(e){b.textContent='Erreur — réessayez ou téléchargez fichier par fichier';}
+ setTimeout(()=>{b.disabled=false;b.textContent=lab;bar.style.display='none';i.style.width=0},4000);});
+</script></body></html>
